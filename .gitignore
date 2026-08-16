@@ -1,0 +1,43 @@
+# Byte-compiled / Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Python Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Large Model Weights (exceeds GitHub file size limit of 100MB)
+*.safetensors
+*.bin
+*.pt
+*.onnx
+*.h5
+*.ckpt
+saved_summary_model/*.safetensors
+saved_summary_model/*.bin
+
+# Environment & Secret files
+.env
+.env.local
+.env.*
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
